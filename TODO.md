@@ -1,0 +1,29 @@
+# High Level Tasks
+
+- [x] Web server general
+  - [x] Serve static resources
+  - [x] Handle basic authentication (dev/test)
+  - [x] Handle OAuth2 _(implemented but untested)_
+- [ ] Database (OrientDB)
+  - [x] Setup schema auto-initialization pattern
+  - [x] Basic data read/write access
+  - [x] Serialization to/from clojure maps
+  - [ ] Advanced queries
+- [ ] Schema
+  - [x] Plant 
+  - [ ] Report
+  - [ ] Site
+- [ ] REST API
+  - [x] Integrate with authentication system
+  - [x] Read from DB
+  - [ ] Write to DB
+- [ ] Web App 
+  - [x] Setup npm/gulp workflow
+  - [x] Setup React app (with "(re)flux" architecture elements)
+  - [x] Setup client side routing (single page app)
+  - [x] Basic UI (bootstrap)
+  - [x] Integrate authentication/login
+  - [x] About Page
+  - [ ] Landing Page
+  - [ ] Browse Plants
+  - [ ] View Plant Details/History
