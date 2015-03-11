@@ -4,7 +4,7 @@
   - [x] Serve static resources
   - [x] Handle basic authentication (dev/test)
   - [x] Handle OAuth2 _(implemented but untested)_
-- [ ] Database (OrientDB)
+- [ ] Database (OrientDB via Graph API (Tinkerpop))
   - [x] Setup schema auto-initialization pattern
   - [x] Basic data read/write access
   - [x] Serialization to/from clojure maps
