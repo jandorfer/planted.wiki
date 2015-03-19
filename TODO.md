@@ -9,14 +9,17 @@
   - [x] Basic data read/write access
   - [x] Serialization to/from clojure maps
   - [ ] Advanced queries
-- [ ] Schema
+- [x] Schema
   - [x] Plant 
-  - [ ] Report
-  - [ ] Site
+  - [x] Report
+  - [x] Site
 - [ ] REST API
   - [x] Integrate with authentication system
-  - [x] Read from DB
-  - [ ] Write to DB
+  - [ ] Read from DB - Sites
+  - [x] Read from DB - Plants
+  - [ ] Write to DB - Site
+  - [x] Write to DB - Plant
+  - [ ] Write to DB - Report
 - [ ] Web App 
   - [x] Setup npm/gulp workflow
   - [x] Setup React app (with "(re)flux" architecture elements)
@@ -25,5 +28,7 @@
   - [x] Integrate authentication/login
   - [x] About Page
   - [ ] Landing Page
-  - [ ] Browse Plants
-  - [ ] View Plant Details/History
+  - [ ] Site list
+  - [x] Browse Plants
+  - [ ] View Plant Details
+  - [ ] View Plant Report History
